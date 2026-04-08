@@ -53,13 +53,14 @@
             "id": "f190099d3e297a50",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "listado.base",
-                "viewName": "Table"
+                "file": "README.md",
+                "mode": "source",
+                "source": true
               },
-              "icon": "lucide-table",
-              "title": "listado"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ],
@@ -136,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "listado.base",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -146,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for listado"
+              "title": "Backlinks for README"
             }
           },
           {
@@ -155,12 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "listado.base",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from listado"
+              "title": "Outgoing links from README"
             }
           },
           {
@@ -198,17 +199,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "listado.base",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of listado"
+              "title": "Outline of README"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -226,11 +227,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2349486ce2b79755",
+  "active": "f190099d3e297a50",
   "lastOpenFiles": [
+    "experiencias/2026-04-08_el-codigo-es-lava-rep1.md",
     "experiencias/2026-04-08_el-codigo-es-lava.md",
-    "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia.md",
     "listado.base",
+    "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia.md",
     "README.md",
     "README 1.md",
     "experiencias/Untitled.md",
