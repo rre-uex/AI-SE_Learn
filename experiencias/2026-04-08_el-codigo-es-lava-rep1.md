@@ -23,12 +23,14 @@ tags:
 ### Descripción General
 La innovación “El código es lava” tiene como propósito que el estudiantado experimente un paradigma de desarrollo impulsado por IA en el que su rol principal no es “picar código”, sino diseñar, especificar y verificar cambios en un sistema software existente, usando el framework OpenSpec como eje conductor. La idea central es que el código se convierte en “lava”: intocable directamente, de modo que cualquier cambio debe pasar por buenas especificaciones y por la mediación de un agente IA.
 
+![codigo-lava](codigo-lava.png)
+
 ### Motivación
 En la era de la IA es fundamental que el alumnado aprenda a evaluar la calidad del código generado por la IA. Además, es importante que adquiera habilidades para poder influir en esa calidad a través de las especificaciones.
 
 ### Experiencias relacionadas
 
-[2026-04-08_el-codigo-es-lava](2026-04-08_el-codigo-es-lava.md)
+Experiencia original: [2026-04-08_el-codigo-es-lava](2026-04-08_el-codigo-es-lava.md)
 
 ---
 

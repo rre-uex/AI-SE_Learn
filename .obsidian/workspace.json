@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
-                "mode": "source",
+                "file": "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1"
             }
           }
         ],
@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for README"
+              "title": "Backlinks for 2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1"
             }
           },
           {
@@ -156,12 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from README"
+              "title": "Outgoing links from 2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1"
             }
           },
           {
@@ -199,13 +199,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline of 2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1"
             }
           }
         ],
@@ -229,11 +229,14 @@
   },
   "active": "f190099d3e297a50",
   "lastOpenFiles": [
+    "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia.md",
+    "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia-1.md",
     "experiencias/2026-04-08_el-codigo-es-lava-rep1.md",
+    "assets/img/codigo-lava.png",
+    "assets/img/Gemini_Generated_Image_4uqvb94uqvb94uqv.png",
+    "README.md",
     "experiencias/2026-04-08_el-codigo-es-lava.md",
     "listado.base",
-    "experiencias/2026-04-08_del-ship-it-al-prove-it-auditoria-de-calidad-con-y-sin-ia.md",
-    "README.md",
     "README 1.md",
     "experiencias/Untitled.md",
     "experiencias/Untitled 1.md",
